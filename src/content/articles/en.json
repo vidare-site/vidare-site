@@ -1,30 +1,30 @@
 {
   "online-psychotherapy-adults": {
     "label": "Online psychotherapy for adults",
-    "title": "Online psychotherapy for adults in Brazil and Europe",
-    "description": "Online psychotherapy for Brazilians in Brazil and Europe, with EMDR, Schema Therapy, CBT and ACT. Learn about care with Ricardo Correa.",
+    "title": "Online psychotherapy for adults, including people living abroad",
+    "description": "Online psychotherapy for adults, including people living abroad, with EMDR, Schema Therapy, CBT and ACT. In Portuguese, English and Swedish.",
     "intro": [
-      "Sometimes daily life keeps going while you feel overloaded, distant from others or without room to understand what you are experiencing. Psychotherapy can offer time to explore these difficulties, without requiring you to arrive with a clear explanation or a diagnosis before the first conversation takes place.",
-      "Care is intended for Brazilian adults in Brazil and Europe and always takes place online. We can discuss anxiety, stress, relationships, distressing experiences and recurring patterns, considering both what feels difficult now and how these experiences connect with your life history, rather than treating every concern in isolation."
+      "You might be keeping up with work and family while wishing you had somewhere to talk about how things have been. Sometimes there is a clear reason to start therapy, like a separation or a move abroad. Sometimes you just notice that the things you used to manage on your own have begun to feel heavier.",
+      "I offer online therapy to adults, including Brazilians and others living outside their home country. You can bring whatever is on your mind, from worry or stress to a difficult memory, trouble in a relationship or a pattern you keep noticing. A recent moment can give us a place to start making sense of your experience."
     ],
     "sections": [
-      {"title": "How we develop the work together", "paragraphs": [
-        "In the first session, I seek to understand what brings you to therapy, your circumstances and what you hope for. We also discuss how the work is organised and the conditions for online care, including privacy, connection and support available in the place where you are living.",
-        "I work with EMDR, Schema Therapy, CBT and ACT, choosing resources according to assessment and the goals we develop together. The process often includes looking at everyday situations, understanding ways of protecting yourself and trying different responses, rather than following the same sequence for everyone who seeks care."
+      {"title": "What we talk about at first", "paragraphs": [
+        "In the first session, I listen to what has brought you to therapy and ask what you would like to change in your day-to-day life. If the words are hard to find, we can start with something that happened this week. We will also talk about privacy and practicalities for meeting online.",
+        "I work with CBT, ACT, Schema Therapy and EMDR. Together we can choose an approach that fits what you are living through and what you want to work on. You might notice a familiar reaction, understand where it comes from and try another way to respond in a situation that matters to you."
       ]},
-      {"title": "The format and limits of this care", "paragraphs": [
-        "Sessions last 50 minutes, or 90 minutes for EMDR, and are available in Portuguese, English or Swedish. I respect professional confidentiality under the Code of Ethics, including its limits and obligations, and we discuss how to protect your privacy during our meetings and in the space where you join.",
-        "This is private care, without health insurance plans, and the length of therapy depends on your needs and ongoing review. Online therapy may not be suitable for every situation, so this choice is assessed and can be reconsidered if your circumstances or the support you need change during the process."
+      {"title": "How sessions work", "paragraphs": [
+        "I see people online in Portuguese, English and Swedish. Sessions last 50 minutes, or 90 minutes for EMDR. Care is private, and I follow the professional confidentiality rules in the Code of Ethics and talk with you about privacy during sessions.",
+        "If you are living abroad, we can talk about what day-to-day life is like where you are and what support is within reach. Over time, we can come back to what brought you to therapy and see which issues still need attention or what you would like to focus on next."
       ]}
     ],
     "faqs": [
-      ["What happens in the first online therapy session?", "It is a conversation about what brings you to therapy and what you hope for. You can share what feels possible at that time while we clarify the format, initial goals and conditions for online care."],
-      ["Can I have therapy in Portuguese while living in Europe?", "Yes, care is intended for Brazilians in Brazil and Europe. In our initial conversation, we check your location, scheduling and the support available where you live."],
-      ["What is the difference between CBT, ACT, Schema Therapy and EMDR?", "They organise clinical work in different ways. CBT explores thoughts and behaviours, ACT considers your relationship with inner experiences and values, Schema Therapy investigates recurring patterns, and EMDR may be considered for distressing memories after assessment."],
-      ["Do I need to know how to explain my feelings before starting?", "You do not need to have everything organised before the first session. Understanding and putting words to your experience is often part of the early conversations."],
-      ["How long does therapy take?", "The length varies and is not defined by a promise of a number of sessions or an outcome. We review your needs and goals throughout the work."],
-      ["Do you accept health insurance?", "This is private care, without health insurance plans. Sessions last 50 minutes, or 90 minutes for EMDR, and questions about the format can be discussed during initial contact."],
-      ["When might online therapy not be appropriate?", "The format may be insufficient during a crisis, immediate risk or a need for closer in-person support. A lack of privacy or suitable conditions to participate also needs consideration, and assessment may indicate another form of care."]
+      ["What happens in the first online therapy session?", "We talk about what has brought you to therapy and what you hope might change. You can tell me whatever you feel comfortable sharing, and I will explain how we meet online."],
+      ["Can I have therapy online if I live abroad?", "Yes, I work online with adults, including people living abroad, in Portuguese, English and Swedish. We can talk about where you live, what times work and how you can have privacy for your sessions."],
+      ["What is the difference between CBT, ACT, Schema Therapy and EMDR?", "CBT looks at how thoughts, feelings and actions affect one another, and ACT can help you make room for difficult experiences while doing more of what matters to you. Schema Therapy explores recurring patterns, and EMDR can be considered for distressing memories after an assessment."],
+      ["Do I need to know how to explain my feelings before starting?", "You can start with whatever you can put into words today. A recent situation is often a good place for us to begin making sense of how you feel."],
+      ["How long does therapy take?", "The length varies from person to person. I cannot guarantee a particular outcome or timeframe, and we will talk along the way about what is changing and what still needs attention."],
+      ["Do you accept health insurance?", "I offer privately paid sessions and do not take health insurance. Sessions last 50 minutes, or 90 minutes for EMDR, and you can ask about practical details when you first get in touch."],
+      ["When might online therapy not be appropriate?", "Online therapy can fall short during a crisis or when you need support in person. If there is an immediate risk, seek local emergency care. We also talk about whether you have enough privacy to take part online."]
     ],
     "related": ["anxiety", "trauma", "emdr-schema-therapy"]
   },
@@ -33,56 +33,56 @@
     "title": "Psychotherapy for distressing experiences and trauma",
     "description": "A space to explore distressing experiences and their effects in the present. Online psychotherapy with individual assessment and respect for your pace.",
     "intro": [
-      "Some experiences remain difficult long after they have happened. You may notice painful memories, tension, withdrawal or reactions you do not fully understand, but these experiences alone do not establish that you have trauma, define who you are or determine what your therapy will need to look like.",
-      "Psychotherapy offers space to explore what is happening now and how it relates to your history. You do not need to find an explanation immediately or describe details you do not yet feel ready to approach, because understanding develops gradually within the work and in conversation with you."
+      "Sometimes a difficult experience comes back to mind in the middle of an ordinary day. You might tense up during a conversation or feel the urge to leave, and only later wonder what set it off. We can begin with what you notice now and talk about how these moments affect the rest of your life.",
+      "You decide what you feel ready to share. Some people start with the nights they are having trouble sleeping, a relationship that has become difficult or the feeling of always being on alert. Talking about everyday moments can help us choose what to give attention to first and where to go from there."
     ],
     "sections": [
-      {"title": "Work that considers your current circumstances", "paragraphs": [
-        "We begin by discussing what feels difficult, how it affects your routine and what support you have today. Planning considers relationships, rest and the ways you manage difficult emotions, without assuming that every difficulty has the same origin or that the same approach will suit every person.",
-        "Depending on assessment, we may work on resources for everyday life and, when appropriate, address distressing experiences more directly. EMDR, Schema Therapy, CBT and ACT are possibilities within an individual plan, and you take part in decisions about what we will focus on and how we approach it."
+      {"title": "Finding a place to start", "paragraphs": [
+        "I ask how your days have been, when things feel harder and whether there is someone you can turn to. What already helps, even a little, matters to our work too. We can give some time to what is happening now and decide together when to talk more closely about a difficult memory.",
+        "We can look at the ways you have learned to cope and what happens when one of those ways is harder to rely on. I work with EMDR, Schema Therapy, CBT and ACT and will explain which approach might suit what you would like to explore at this point in your life."
       ]},
-      {"title": "The place of EMDR and online care", "paragraphs": [
-        "EMDR has scientific support for trauma and post-traumatic stress disorder, known as PTSD. It may be considered for other concerns after assessment, but its indication does not follow simply from having a difficult memory and does not mean that everyone who seeks therapy needs to use this approach.",
-        "I work with Brazilians in Brazil and Europe exclusively online, with 50-minute sessions, or 90 minutes for EMDR. During an intense crisis, immediate risk or a need for in-person support, other resources may need priority, and planning must consider services available in the place where you are living."
+      {"title": "Where EMDR may fit", "paragraphs": [
+        "EMDR has scientific support for trauma and post-traumatic stress disorder, or PTSD. It may be considered for other concerns after an assessment. If I think EMDR could be an option for you, we can talk about what sessions involve and what would help you feel ready to work with a memory.",
+        "I work online with adults, including people living abroad. Sessions last 50 minutes, or 90 minutes for EMDR. As we talk, you can tell me if you need a pause or want to take a different direction. We can also discuss what support is available to you between sessions if things feel difficult."
       ]}
     ],
     "faqs": [
-      ["How can I know whether my feelings relate to trauma?", "That connection needs assessment and cannot be established through a symptom checklist alone. We can discuss when distress appears, what you have experienced and how those experiences affect your life today."],
-      ["Will I have to describe everything that happened?", "You do not need to describe every detail immediately. We discuss what feels possible at that time and develop the work with attention to your circumstances and pace."],
-      ["Is EMDR the only way to work with trauma?", "No, care can involve different approaches. The choice of EMDR, CBT, Schema Therapy, ACT or an integration of resources depends on individual assessment and needs."],
-      ["Can we work with childhood experiences in therapy?", "Yes, childhood experiences can be part of the work when they help us understand present difficulties. This does not require assuming in advance that they explain everything you feel today."],
-      ["How long does working through a painful experience take?", "A timeframe cannot be promised before assessment and ongoing care. Your history, current context and goals influence planning, which may change during the process."],
-      ["Can I start while I am going through a crisis?", "We can assess your need for care, but online therapy may be insufficient during a crisis. When there is immediate risk or a need for in-person support, local emergency care takes priority."],
-      ["Can I have this therapy while living outside Brazil?", "Care is intended for Brazilians in Brazil and Europe. Before starting, we assess the conditions for online work and support available in your location."]
+      ["How can I know whether my feelings relate to trauma?", "We can explore that together by talking about what you have lived through and what you notice now. I will listen for when the distress comes up and what those situations bring to mind for you."],
+      ["Will I have to describe everything that happened?", "You can tell me what feels possible to share today. We can start with how things are now and spend time on other parts of your story when you feel ready."],
+      ["Is EMDR the only way to work with trauma?", "There are several ways to work with painful experiences. We can talk about what you want help with and what EMDR, CBT, Schema Therapy or ACT might offer in your situation."],
+      ["Can we work with childhood experiences in therapy?", "Yes, childhood experiences can be part of therapy when they help us understand something you are dealing with today. A memory you already have or a present-day situation that brought up an old feeling can be a place to start."],
+      ["How long does working through a painful experience take?", "The length varies with your history and your situation now. I cannot guarantee a particular outcome or timeframe, and we can revisit what needs attention as the work progresses."],
+      ["Can I start while I am going through a crisis?", "Online therapy may be insufficient during a crisis. If there is an immediate risk or you need urgent support in person, seek local emergency care."],
+      ["Can I have trauma therapy online if I live abroad?", "Yes, I offer online therapy in Portuguese, English and Swedish to adults, including people living abroad. Before we start, we talk about where you live, privacy for sessions and what support you can reach locally."]
     ],
     "related": ["emdr", "schema-therapy", "emdr-schema-therapy"]
   },
   "anxiety": {
     "label": "Psychotherapy for anxiety",
     "title": "Online psychotherapy for anxiety",
-    "description": "Psychotherapy to explore worry, self-criticism and anxiety in daily life. Online care for Brazilians living in Brazil and Europe.",
+    "description": "Online therapy for anxiety, worry and self-criticism. For adults, including people living abroad, in Portuguese, English and Swedish.",
     "intro": [
-      "Worry can take up considerable space even when daily life seems under control. You may spend time anticipating problems, replaying conversations or trying to avoid mistakes, yet still find it difficult to rest or recognise what you need at that moment, without knowing how to step out of the repetition.",
-      "These experiences deserve attention without receiving a diagnosis from a text on the internet. Psychotherapy may help you understand when anxiety appears, what makes it more intense and which attempts to manage it offer brief relief or create other difficulties over time, in the context of your own life."
+      "Perhaps you reread a message several times before sending it, replay a conversation from earlier in the day or spend the evening thinking through everything that might go wrong tomorrow. Anxiety can show up in moments like these. If it starts taking up a lot of room, we can talk about when it comes up and what feels hardest.",
+      "Some people come to therapy with a clear sense of where anxiety gets in the way, whether at work or in their relationships. Others feel it across several parts of life. I can help you slow down and notice what tends to happen just before, during and after the hardest moments."
     ],
     "sections": [
-      {"title": "Understanding what happens in your life", "paragraphs": [
-        "We discuss specific situations, thoughts, emotions and behaviours, including demands at work and in relationships. We also consider your history and circumstances, because moving countries, a difficult relationship or a period of overload can mean different things for each person who seeks support, rather than having a single explanation.",
-        "CBT can offer ways to investigate worries and try different responses in everyday life. ACT resources may help change your relationship with difficult thoughts, while Schema Therapy may contribute when self-criticism or fear of rejection appear as patterns that have been present for a long time in different situations."
+      {"title": "What we can notice together", "paragraphs": [
+        "We might start with a situation from your week and look at what crossed your mind, what you felt in your body and how you responded. That can help us see what makes things easier in the moment and what may keep the worry going after the situation has passed.",
+        "In CBT, we can explore the links between thoughts, feelings and actions. ACT can help you make space for discomfort while giving more attention to something that matters to you. If anxiety often comes up in relationships, Schema Therapy can help us make sense of familiar fears and ways of protecting yourself."
       ]},
-      {"title": "An individual plan with goals we review", "paragraphs": [
-        "The work does not demand that you eliminate all anxiety or control everything you feel. We can develop goals that fit your current circumstances, such as recognising needs, approaching meaningful situations or exploring boundaries, while following what makes sense for you and reviewing the direction when this is needed.",
-        "I work with Brazilian adults in Brazil and Europe exclusively online, in sessions lasting 50 minutes. Assessment also considers whether other care is needed, and online work may not suit every situation, particularly during a crisis or when closer in-person support is necessary alongside or before ongoing psychotherapy."
+      {"title": "Choosing a next step that fits your life", "paragraphs": [
+        "We can decide together what would be useful to work on first. Sometimes we will spend time on why a particular conversation feels so threatening. At other times, we might think about a manageable way to approach something you have been putting off and see what you notice when you try it.",
+        "If difficult memories come up alongside anxiety, we can talk about them and consider what approach fits. EMDR has scientific support for trauma and PTSD and may be considered for other concerns after an assessment. I work online with adults, including people living abroad. Sessions last 50 minutes, or 90 minutes if we work with EMDR."
       ]}
     ],
     "faqs": [
-      ["How do I know whether my anxiety needs therapy?", "You can seek care when worry causes distress or makes life difficult, even without a diagnosis. An initial conversation helps us understand that impact and assess what support may be appropriate."],
-      ["Will therapy make anxiety disappear?", "It is not possible to promise that anxiety will disappear. Therapy may help you understand your experience and develop different ways of responding, considering your circumstances, needs and limits."],
-      ["Do you use CBT for anxiety?", "Yes, CBT is one of the approaches I use. It may help investigate thoughts and behaviours connected with difficulties, and other resources can be integrated when assessment indicates a reason to do so."],
-      ["What if anxiety appears in my relationships?", "This can be explored in therapy, considering present situations and your relationship history. Schema Therapy may be an option when particular fears and ways of protecting yourself recur over time."],
-      ["Do I need EMDR for anxiety?", "Anxiety alone does not determine whether EMDR is indicated. EMDR has scientific support for trauma and PTSD and may be considered for other concerns after individual assessment."],
-      ["How long does anxiety therapy take?", "The length varies with your concerns and goals, without a guaranteed timeframe. We review the plan during sessions, which last 50 minutes, or 90 minutes if EMDR work is indicated."],
-      ["Is online therapy suitable during a crisis?", "The format may be insufficient when there is immediate risk or a need for in-person support. Local emergency care is important in that situation, and ongoing therapy can subsequently be assessed according to your needs."]
+      ["How do I know whether my anxiety needs therapy?", "You can seek therapy when worry is causing distress or limiting what you can do. In our first conversation, we can look at where it shows up and what you would like to do with more ease."],
+      ["Will therapy make anxiety disappear?", "Therapy can help you understand the anxiety and find other ways of responding when it shows up. We might start with one situation where it is taking up more of your energy than you would like."],
+      ["Do you use CBT for anxiety?", "Yes, I use CBT to explore how thoughts, feelings and actions are linked to worry. We can use examples from your life to think about what you might do differently in those moments."],
+      ["What if anxiety appears in my relationships?", "We can talk about what happens in your relationships and what you have learned about trusting people, asking for help or saying when something bothers you. Schema Therapy may help when the same fears appear in different relationships."],
+      ["Do I need EMDR for anxiety?", "We can assess together whether EMDR fits what you are going through. It has scientific support for trauma and PTSD and may be considered for other concerns after an assessment."],
+      ["How long does anxiety therapy take?", "The length varies with what you are going through and what you would like to work on. I cannot guarantee a particular outcome or timeframe, and we will talk about how things are going as we meet."],
+      ["Is online therapy suitable during a crisis?", "Online therapy may be insufficient in a crisis or when you need support in person. If there is an immediate risk, seek local emergency care."]
     ],
     "related": ["schema-therapy", "burnout", "online-psychotherapy-adults"]
   },
@@ -91,55 +91,55 @@
     "title": "Online psychotherapy for burnout and overload",
     "description": "A space to explore work-related exhaustion, self-criticism and boundaries. Online psychotherapy with attention to the circumstances of your life.",
     "intro": [
-      "When work occupies most of your life, rest may stop feeling sufficient. You might notice persistent exhaustion, distance from tasks or difficulty recognising yourself in your routine, and these experiences deserve attention without being understood as a personal failure or automatically treated as a diagnosis based on a short description.",
-      "Burnout refers to exhaustion associated with the work context, while stress can also appear in other parts of life. Understanding what is happening involves looking at the circumstances in which you live, how long difficulties have been present and how they affect everyday life, rather than relying on a label alone."
+      "You might finish a day at work so tired that deciding what to have for dinner feels like another task. Sometimes you spend part of Sunday thinking about Monday, or a work message stays on your mind long after you put your phone away. We can talk about what is taking up so much space and how it affects the rest of your life.",
+      "Burnout is linked to chronic stress at work. If some of these situations sound familiar, we can look at what has been happening both at work and outside it. We can also make room for the pressure you might feel to keep doing everything you used to manage."
     ],
     "sections": [
-      {"title": "Exploring overload without placing everything on you", "paragraphs": [
-        "Therapy can include discussing demands, autonomy, work relationships and realistic opportunities for rest and support. Self-criticism may contribute to this picture, but that does not mean the problem is only individual or that changing your thoughts alone will resolve difficult working conditions or the demands of your environment.",
-        "The work may involve recognising signs of overload and investigating what makes boundaries difficult to establish. It can also create space to understand feelings related to performance and guilt, considering your needs and the choices available in your circumstances instead of adding another demand to recover quickly or perform differently."]},
-      {"title": "Developing possibilities for care and recovery", "paragraphs": [
-        "I use CBT, ACT and Schema Therapy according to assessment, and may integrate other resources when indicated. We develop goals together that can involve your relationship with work, opportunities for recovery and supportive relationships, without promising a return to a previous pace or a set timeframe for improvement.",
-        "Care is exclusively online for Brazilian adults in Brazil and Europe, in sessions lasting 50 minutes. Intense fatigue and important changes in health may require other care alongside psychotherapy, and assessment may indicate medical evaluation or in-person support when this is necessary for your circumstances and your current needs."
+      {"title": "Understanding what is wearing you down", "paragraphs": [
+        "I will ask about your routine, the demands you face, your relationships at work and what happens when you get some time to yourself. We can look at what you have room to change and where more support might help, whether that means sharing tasks or talking with someone on your team.",
+        "It can be hard to notice your own limits when you are used to saying yes to one more task or replying after hours. We can talk about what makes it difficult to say that the workload is too much and what conversations or changes might be realistic for you."]},
+      {"title": "Looking after what you need now", "paragraphs": [
+        "Therapy can help you notice signs of overload, make room for rest and think about what would let you reclaim some time outside work. We can also talk about changes in sleep, mood or concentration and whether it would make sense to seek a medical assessment alongside therapy.",
+        "I offer 50-minute online sessions. We can talk about where you will have privacy and how sessions might fit into your week. Online therapy may be insufficient during a crisis, and if there is an immediate risk, please seek local emergency care."
       ]}
     ],
     "faqs": [
-      ["How can I tell whether it is burnout or a period of tiredness?", "That distinction requires assessing how difficulties relate to work and your wider life context. A text cannot establish what is happening, but persistent fatigue and distress can be reasons to seek care."],
-      ["Does burnout mean I lack ability or willpower?", "Work-related exhaustion should not be reduced to a lack of personal ability. Working conditions and relationships need consideration alongside your history and present needs."],
-      ["Will therapy help me become as productive as before?", "The goal is not to promise the recovery of a previous level of productivity. Therapy may help assess your relationship with work and develop care that takes your circumstances and limits into account."],
-      ["Can I have therapy while continuing in my job?", "Yes, therapy can take place while you are working. Planning considers your routine and opportunities for change, while any need for leave or other care requires appropriate assessment."],
-      ["Do I also need a medical assessment?", "That may be necessary, especially with intense fatigue or important changes in sleep, concentration or health. Psychotherapy does not replace a medical assessment when one is indicated."],
-      ["How long does recovery from exhaustion take?", "A recovery timeframe cannot be promised. Progress depends on different factors, including living and working conditions, and we review goals throughout the work."],
-      ["Do you work with Brazilians employed in Europe?", "Yes, online care is intended for Brazilians in Brazil and Europe. Sessions last 50 minutes, and the initial conversation includes assessing your concerns and the conditions for ongoing therapy."]
+      ["How can I tell whether it is burnout or a period of tiredness?", "We can look at how long you have felt this way, how it connects with work and what happens on days off. If the tiredness persists or affects other parts of your life, we can also consider what else is happening and whether another health concern needs attention."],
+      ["Does burnout mean I lack ability or willpower?", "Work-related exhaustion is linked to the conditions you face, such as sustained demands, a lack of rest and limited support. We can look at what is happening around you and what kind of help you need now."],
+      ["Will therapy help me become as productive as before?", "Therapy can help you look at what is wearing you down and what needs to change for you to have more room for life outside work. We can talk about what you want from work and what limits make sense in your circumstances."],
+      ["Can I have therapy while continuing in my job?", "Yes, we can meet while you continue working. If time away from work or other health care comes up, we can talk about what kind of assessment would be appropriate."],
+      ["Do I also need a medical assessment?", "A medical assessment can help, especially if you are very tired or have noticed changes in sleep, concentration or your health. We can talk about how a medical assessment might fit alongside therapy."],
+      ["How long does recovery from exhaustion take?", "Recovery is shaped by your living and working conditions and the support available to you. I cannot guarantee a particular outcome or timeframe, and we can adjust what we work on as things change."],
+      ["Can I have online therapy for burnout if I work abroad?", "Yes, I offer online sessions in Portuguese, English and Swedish to adults, including people working abroad. We can talk about how a 50-minute session might fit into your week and what support you have nearby."]
     ],
     "related": ["anxiety", "schema-therapy", "online-psychotherapy-adults"]
   },
   "emdr": {
     "label": "EMDR",
     "title": "Online EMDR for trauma and distressing memories",
-    "description": "Learn about online EMDR, its use for trauma and PTSD and the role of assessment. Care with Ricardo Correa, trained in Sweden and Spain.",
+    "description": "Learn about online EMDR, its use for trauma and PTSD and the role of assessment. Care with Ricardo Correa, with EMDR training in Sweden and Spain.",
     "intro": [
-      "A memory can remain difficult to approach even when you understand that the event belongs to the past. Sometimes present situations bring feelings and reactions that seem greater than you can explain, and therapy can offer space to explore these experiences without assuming a diagnosis before we have understood your circumstances.",
-      "EMDR has scientific support for trauma and post-traumatic stress disorder, known as PTSD. It may be considered for other concerns after individual assessment, but the decision depends on understanding your needs, your current circumstances and the plan for care, without a guarantee that a particular response or outcome will follow."
+      "Some memories come back unexpectedly, when you pass a familiar place or hear a certain tone of voice. You might notice yourself tensing up or avoiding particular situations after what happened. If you are carrying that around with you, we can talk about how it shows up in your life and whether EMDR could help you work with it.",
+      "EMDR has scientific support for trauma and post-traumatic stress disorder, or PTSD. It may be considered for other concerns after an assessment. In our first conversation, I want to hear what brought you to therapy, what the past few weeks have been like and what you would like to feel more able to do."
     ],
     "sections": [
-      {"title": "How the work is prepared", "paragraphs": [
-        "We start by understanding what you are experiencing, your history and the support you have today. We discuss how the approach is organised and the conditions for working with distressing experiences, including ways to recognise discomfort and communicate when you need to pause or reconsider what feels possible at that time.",
-        "Work with memories is considered within that plan, without requiring you to approach difficult material in the first session. Preparation and ongoing work can take different amounts of time for each person, and the indication for EMDR may be reviewed if other needs emerge that call for a different focus of care."
+      {"title": "How we get ready", "paragraphs": [
+        "We begin by talking about your history and what would help you feel ready to approach a memory. I explain how EMDR sessions work and we agree on how you can ask for a pause if things feel intense. You are welcome to ask questions and tell me what feels manageable for you.",
+        "If we decide to go ahead with EMDR, we choose together where to start and pay attention to how you feel as we go. Sometimes it makes sense to spend time on what happens in your daily life and what helps you settle before giving a difficult memory more attention."
       ]},
-      {"title": "Online EMDR and clinical training", "paragraphs": [
-        "My EMDR training includes level 1 in Sweden in 2015 and level 2 in Spain in 2017. I work exclusively online, with 90-minute EMDR sessions on an encrypted platform that meets HIPAA, GDPR and LGPD requirements, respecting professional confidentiality under the Code of Ethics throughout the clinical contact.",
-        "The format may be an option for Brazilians in Brazil and Europe when suitable conditions are present. During a crisis, immediate risk, limited privacy or a need for closer in-person support, other resources may need priority before we reassess whether and when this work is appropriate for your current situation."
+      {"title": "My training and how we meet", "paragraphs": [
+        "I qualified as a psychologist in Brazil. I completed level 1 of my EMDR training in Sweden in 2015 and level 2 in Spain in 2017. I offer 90-minute EMDR sessions online on an encrypted platform that meets HIPAA, GDPR and LGPD requirements. I follow the professional confidentiality rules set out in the Code of Ethics.",
+        "Before we begin, we can talk about where you would have privacy for sessions and what support is available nearby. We can also discuss whether working online is a good fit and how we would handle it if you wanted to pause a session or come back to a difficult subject later."
       ]}
     ],
     "faqs": [
-      ["Can EMDR be done online?", "EMDR can be delivered online when assessment indicates that the format is appropriate. The choice considers your concerns, privacy and available support, without guaranteeing results because it is online or because this approach is used."],
-      ["What is EMDR used for?", "EMDR has scientific support for trauma and PTSD. Its use for other concerns may be considered after assessment, without assuming that it is indicated for every emotional difficulty."],
-      ["Can I have EMDR while living outside Brazil?", "Care is intended for Brazilians in Brazil and Europe. Before starting, we check your location, the conditions for online sessions and support that can be accessed where you live."],
-      ["Do I have to begin with my most painful memory?", "You do not need to begin with a particularly difficult memory. The initial work includes assessment, explanation and preparation, with room to discuss limits and what feels possible to approach at that time."],
-      ["Does EMDR erase memories or change what happened?", "The work does not aim to erase your history or change events. We follow how you experience memories and associated distress, without asserting a single mechanism of action or promising a specific response."],
-      ["How long is an EMDR session and how many will I need?", "EMDR sessions last 90 minutes. Their number depends on assessment and ongoing review, and cannot be presented as a guaranteed timeframe or outcome."],
-      ["When might it be better not to start EMDR?", "Work with memories may need to wait during a crisis, immediate risk or insufficient conditions for online care. Assessment may indicate developing other resources or prioritising in-person or emergency care according to your needs."]
+      ["Can EMDR be done online?", "EMDR can be done online when we have assessed that the format is right for you. Before we start, we will talk about privacy, your connection and the support available where you live."],
+      ["What is EMDR used for?", "EMDR has scientific support for trauma and PTSD. It may be considered for other concerns after an assessment of what you are experiencing and what you would like to work on."],
+      ["Can I have EMDR online if I live abroad?", "Yes, we can consider online EMDR if you live abroad and the format suits your needs. I work with adults in Portuguese, English and Swedish. We can talk about where you can have a private session and what support you can reach locally."],
+      ["Do I have to begin with my most painful memory?", "We can start with how you are feeling today and what you would like to understand about your reactions. I will explain how we can work with memories and we can decide together where to begin."],
+      ["Does EMDR erase memories or change what happened?", "EMDR focuses on the way you experience a memory now and the distress it can bring up. What happened remains part of your story, and in our sessions we can notice whether the way it feels to remember changes over time."],
+      ["How long is an EMDR session and how many will I need?", "An EMDR session lasts 90 minutes. I cannot guarantee a particular outcome or timeframe, and we will talk about how many sessions may be useful as we go."],
+      ["When might it be better not to start EMDR?", "Work with memories can wait if you are in crisis or need care in person. Online therapy may be insufficient at those times, so seek local emergency care if there is an immediate risk."]
     ],
     "related": ["trauma", "schema-therapy", "emdr-schema-therapy"]
   },
@@ -148,27 +148,27 @@
     "title": "Schema Therapy for recurring patterns",
     "description": "Explore recurring emotional and relationship patterns. Online Schema Therapy with attention to your life history and present needs.",
     "intro": [
-      "You may notice that relationships, jobs or countries change while similar difficulties return. Fear of disappointing others, demanding expectations of yourself or a sense that your needs come last may reappear, even when you consciously try to respond in another way or make different choices about your daily life.",
-      "Schema Therapy may help you understand these patterns in the context of your history and what is happening today. The work considers earlier experiences, emotional needs and ways of protecting yourself, without using these ideas as labels or as a single explanation for every part of your life."
+      "You leave a conversation wishing you had said what you really thought, after deciding in the moment that it felt safer to agree. Or you notice that you keep trying to earn people's approval, even with people you know well. If that sounds familiar, we can look at what comes up for you in those moments and what you have learned to do to protect yourself.",
+      "Schema Therapy can help you recognise patterns in your feelings, choices and relationships. We can start with moments from your everyday life, look at where a familiar reaction came from and talk about what you would like to do if a similar situation comes up again."
     ],
     "sections": [
-      {"title": "Understanding repetition without reducing yourself to it", "paragraphs": [
-        "In sessions, we can observe how particular situations bring up expectations, feelings and responses that have become familiar. Sometimes a way of protecting yourself that made sense earlier starts to create difficulties, and understanding it can make room for choices that fit your present needs and circumstances more closely.",
-        "Therapy may include talking about relationships, recognising feelings and needs and trying different ways of responding in daily life. The aim is not to discover a hidden defect in you, but to explore together how patterns appear and what possibilities can be developed over time as the work unfolds."
+      {"title": "Understanding a pattern in your life", "paragraphs": [
+        "A pattern can show up as a thought that keeps returning, like expecting to disappoint someone, or as a habit, like taking care of everything yourself before asking for help. Often, the response made sense earlier in life. Together, we can look at when it helps you today and when it makes things harder.",
+        "We can talk about relationships that mattered, what you needed at the time and how you learned to deal with what you felt. A present-day situation might bring a similar one to mind. You can share what you recognise in your story, a little at a time, and tell me what you want to understand better."
       ]},
-      {"title": "How this approach fits within therapy", "paragraphs": [
-        "My Schema Therapy training took place from 2021 to 2023 and is recognised by ISST. The approach may be integrated with CBT, ACT and EMDR when assessment indicates a reason, taking account of current difficulties and any distressing memories that may require specific attention within the plan for care.",
-        "Care is exclusively online for Brazilian adults in Brazil and Europe, in 50-minute sessions, or 90 minutes for EMDR. The length of therapy varies and goals are reviewed during the work, without a promise of permanent change, a cure or a timeframe for recurring patterns to stop appearing in your life."
+      {"title": "Trying a different response", "paragraphs": [
+        "Once you start to recognise a pattern, we can talk about what you would like to try next time. That might be asking for a little time, letting someone help or being kinder to yourself when something goes wrong. We will choose examples that fit your life.",
+        "I work online with adults, including people living abroad, and sessions last 50 minutes. If a painful memory keeps coming up, we can assess whether using EMDR at some point could be helpful. Throughout our conversations, you can tell me how the work feels and what you would like to take from it into your life outside therapy."
       ]}
     ],
     "faqs": [
-      ["What is Schema Therapy for?", "It may help you understand and work with recurring emotional and relationship patterns. The focus considers your history, needs and present situations without reducing you to a set of schemas."],
-      ["I have patterns that go back to childhood, what can therapy do?", "Therapy can investigate how these patterns developed and how they appear in the present. With that understanding, we can work on other ways of recognising needs and responding to situations at a pace that is possible for you."],
-      ["Do I need to remember my whole childhood?", "You do not need complete memories or a ready explanation of childhood. We can begin with current difficulties and experiences you recognise, without pressuring you to construct memories."],
-      ["How does Schema Therapy differ from CBT?", "Both approaches can explore thoughts, feelings and behaviours, but organise the work differently. Schema Therapy pays particular attention to long-standing patterns, emotional needs and relationship history, and resources can be integrated according to assessment."],
-      ["Can Schema Therapy and EMDR be used together?", "Yes, integration may be considered when recurring patterns and distressing experiences need attention. That depends on assessment and planning, without implying that the combination is necessary or superior in every case."],
-      ["How long does it take to change a pattern?", "A timeframe or permanent change cannot be promised. Therapy considers your history, circumstances and goals, and the plan is reviewed in light of what happens during the process."],
-      ["Can Schema Therapy take place online?", "Yes, therapy can take place online after assessing whether the format is suitable. Sessions last 50 minutes, and privacy, crisis situations and any need for in-person support must be considered."]
+      ["What is Schema Therapy for?", "It can help you make sense of recurring patterns in how you feel and relate to people. We can explore where these patterns came from and look at situations where you would like to respond differently today."],
+      ["I have patterns that go back to childhood, what can therapy do?", "We can look at how the patterns developed and where they show up in your life now. That can give us a starting point for recognising what you need and trying different ways of expressing it in a relationship."],
+      ["Do I need to remember my whole childhood?", "You can start with what you remember and what is happening now. If more memories come up as we talk, we can make time for them at a pace that feels right to you."],
+      ["How does Schema Therapy differ from CBT?", "CBT looks at the links between thoughts, feelings and actions. Schema Therapy gives particular attention to long-standing patterns, emotional needs and the relationships in which those patterns formed."],
+      ["Can Schema Therapy and EMDR be used together?", "Yes, we can consider both when you are dealing with recurring patterns and painful memories. I will talk with you about what each approach could bring and when it might help to use the other one."],
+      ["How long does it take to change a pattern?", "The length varies with your story, circumstances and what you would like to work on. I cannot guarantee a particular outcome or timeframe, and we can notice together what changes over time."],
+      ["Can Schema Therapy take place online?", "Yes, I offer 50-minute online sessions if the format is right for you. Online therapy can fall short in a crisis, so seek local emergency care if there is an immediate risk."]
     ],
     "related": ["emdr-schema-therapy", "anxiety", "emdr"]
   },
@@ -177,27 +177,27 @@
     "title": "EMDR and Schema Therapy together: who it may suit and how it works",
     "description": "Learn when EMDR and Schema Therapy may be integrated in work with distressing memories and recurring patterns, following individual assessment.",
     "intro": [
-      "Sometimes a person seeks therapy because two difficulties seem connected: experiences that remain painful and ways of relating that keep recurring. A memory may bring distress while self-criticism, fear of rejection or difficulty setting boundaries appear in different situations, making it hard to understand what needs attention in the present.",
-      "In this context, EMDR and Schema Therapy may be considered within the same course of care after individual assessment. The choice is not based on adding techniques or promising a greater effect, but on understanding whether each approach has a relevant role in that person’s needs and goals for therapy."
+      "A conversation can be going well until a small shift in tone leaves you bracing for criticism. You might recognise the feeling from other relationships, or find yourself thinking about something that happened years ago. In therapy, we can take a closer look at moments like this and make sense of why they affect you so strongly.",
+      "Schema Therapy and EMDR can be part of the same course of therapy when painful memories and recurring patterns both matter to what you are going through. I will talk it through with you and help you decide where to begin and whether one or both approaches might be useful."
     ],
     "sections": [
-      {"title": "What each approach may contribute", "paragraphs": [
-        "Schema Therapy may contribute to understanding emotional and relationship patterns, needs and ways of protecting yourself developed throughout life. This perspective helps us discuss how you relate to yourself and others today, without turning your history into a fixed label or assuming it determines every possibility for your future.",
-        "EMDR has scientific support for trauma and PTSD and may be considered for other concerns after assessment. When distressing memories are relevant to planning, its use can be discussed within care, without claiming that work on one memory will, by itself, resolve every difficulty you experience in your current life."
+      {"title": "What each approach brings", "paragraphs": [
+        "With Schema Therapy, we can explore what happens when you find yourself keeping the peace, expecting rejection or pulling away just when you want to feel closer. We might talk about where you learned to respond that way and what you would like to try the next time a familiar situation comes up.",
+        "EMDR has scientific support for trauma and post-traumatic stress disorder, or PTSD. It may be considered for other concerns after an assessment. If a particular memory keeps coming up in our conversations, we can talk about how it affects you now and whether it would help to spend some time working with it."
       ]},
-      {"title": "How integration is planned and when it may need to wait", "paragraphs": [
-        "We begin by understanding your concerns, circumstances and available support, and discuss possible ways of working together. There may be periods of preparation, exploration of patterns and attention to particular memories, but the sequence is adapted individually, with space to review choices and communicate limits during sessions as needs change.",
-        "The combination may not be indicated, or may need to wait, if assessment points towards another focus, a crisis or a need for in-person support. I work exclusively online, in 50-minute sessions, or 90 minutes for EMDR, and decisions about integration are shared, without a guaranteed outcome or timeframe."
+      {"title": "How we might begin", "paragraphs": [
+        "In the first session, I want to hear what brought you here and how things have been lately. We can start with something from your week and make time for an older memory later, if that feels right. You can tell me when you would like to pause or spend longer on something.",
+        "I see people online for 50 minutes, or 90 minutes for EMDR. Sometimes one approach is a better fit, or you may need support closer to home. Online therapy may be insufficient in a crisis, so please seek local emergency care if there is an immediate risk."
       ]}
     ],
     "faqs": [
-      ["Who might benefit from considering EMDR and Schema Therapy together?", "It may make sense when recurring patterns and distressing memories are relevant to the concerns being explored. Indication depends on assessing your history, current circumstances and the role each approach may have in care."],
-      ["Do I need both approaches to improve?", "The combination is not a requirement for care. We may use one approach or integrate resources according to assessment, without assuming that two techniques bring a larger or faster result."],
-      ["Are both approaches used in the same session?", "That depends on the plan and the needs of that meeting. They may form part of different periods of therapy, without a fixed alternation between techniques."],
-      ["What happens in the first session?", "The first session focuses on understanding your concerns, history and present circumstances. We discuss online care and possible ways of working, without necessarily starting memory processing."],
-      ["When might this combination not be appropriate?", "It may not be indicated when another form of care is more relevant or the proposed work lacks suitable conditions. Intense crisis, immediate risk and any need for in-person support must be considered before starting or continuing the plan."],
-      ["How long are the sessions and the course of therapy?", "Sessions last 50 minutes, or 90 minutes for EMDR. The length of care and the way approaches are integrated vary individually, without a guaranteed number of sessions or outcome."],
-      ["Can I have this therapy online while living in Europe?", "Care is intended for Brazilians in Brazil and Europe and always takes place online. Indication depends on assessing privacy, participation and support available where you live."]
+      ["Who might benefit from considering EMDR and Schema Therapy together?", "It may help when painful memories continue to affect you and you notice similar reactions in different parts of your life. I will explore with you whether there is a place for both approaches in your therapy."],
+      ["Do I need both approaches to improve?", "We can start with the approach that fits what you are going through. If there is a reason to bring in the other one, we will talk about what it could add."],
+      ["Are both approaches used in the same session?", "We may use them at different points in therapy. For example, we could spend one session getting to know a pattern in a relationship and make time at a later session to work with a memory that came up."],
+      ["What happens in the first session?", "It is a chance to tell me what has brought you to therapy and what you would like to understand better. You can choose where to start, and I will explain how we could work together online."],
+      ["When might this combination not be appropriate?", "Sometimes one approach is enough for what you need at the time. If you are in a crisis or need support in person, work with painful memories can wait while you get the care you need."],
+      ["How long are the sessions and the course of therapy?", "Sessions last 50 minutes, or 90 minutes for EMDR. I cannot guarantee a particular outcome or timeframe."],
+      ["Can I work with EMDR and Schema Therapy online if I live abroad?", "Yes, I work online with adults, including people living abroad, in Portuguese, English and Swedish. Before we begin, we can discuss whether this approach suits you, how you can have privacy for sessions and who you can turn to nearby."]
     ],
     "related": ["emdr", "schema-therapy", "trauma"]
   }

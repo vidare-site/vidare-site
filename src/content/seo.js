@@ -128,7 +128,7 @@ const seoByLocale = {
       '/': {
         title: 'Ricardo Correa | Online Psychologist | Vidare',
         description:
-          'Ricardo Correa, clinical psychologist (CRP 05/40839). Online psychotherapy for adults in Brazil and Europe, with EMDR, CBT and Schema Therapy.',
+          'Ricardo Correa, clinical psychologist (CRP 05/40839). Online therapy for adults, including people living abroad. Portuguese, English and Swedish.',
         image: `${SITE_URL}/assets/og-home-en.png`,
         twitterImage: `${SITE_URL}/assets/og-home-en.png`,
         imageAlt: 'Ricardo Correa ,  Vidare Psicologia Integral',
@@ -206,7 +206,7 @@ const seoByLocale = {
       'Cognitive Behavioral Therapy',
       'Acceptance and Commitment Therapy',
     ],
-    areaServed: ['Brazil', 'Sweden', 'Europe', 'Online care'],
+    areaServed: ['Brazil', 'Sweden', 'Europe'],
   },
   sv: {
     siteName: 'Vidare Psicologia Integral',
@@ -214,7 +214,7 @@ const seoByLocale = {
       '/': {
         title: 'Ricardo Correa | Psykolog online | Vidare',
         description:
-          'Ricardo Correa, klinisk psykolog (CRP 05/40839). Onlineterapi för vuxna i Brasilien och Europa med EMDR, KBT och schematerapi.',
+          'Ricardo Correa, klinisk psykolog (CRP 05/40839). Onlineterapi för vuxna, även för dig som bor utomlands. Portugisiska, engelska och svenska.',
         image: `${SITE_URL}/assets/og-home-sv.png`,
         twitterImage: `${SITE_URL}/assets/og-home-sv.png`,
         imageAlt: 'Ricardo Correa ,  Vidare Psicologia Integral',
@@ -292,7 +292,7 @@ const seoByLocale = {
       'Kognitiv beteendeterapi',
       'Acceptance and Commitment Therapy',
     ],
-    areaServed: ['Brasilien', 'Sverige', 'Europa', 'Onlinebehandling'],
+    areaServed: ['Brasilien', 'Sverige', 'Europa'],
   },
 };
 
@@ -325,13 +325,24 @@ function buildStructuredData(locale, path, page) {
     knowsAbout: seoByLocale[locale].knowsAbout,
     sameAs: [SITE_INSTAGRAM],
   };
+  const serviceLocale = {
+    en: {
+      description: 'Ricardo Correa, clinical psychologist (CRP 05/40839). Online sessions in Portuguese, English and Swedish.',
+      audience: 'Adults, including Brazilians and others living outside their home country',
+    },
+    sv: {
+      description: 'Ricardo Correa, klinisk psykolog (CRP 05/40839). Onlinesamtal på portugisiska, engelska och svenska.',
+      audience: 'Vuxna, bland annat brasilianare och andra som bor utanför sitt hemland',
+    },
+  }[locale];
+  const [brazil, sweden, europe] = serviceLocale ? seoByLocale[locale].areaServed : ['Brazil', 'Sweden', 'Europe'];
   const business = {
     '@type': 'ProfessionalService', '@id': ORGANIZATION_ID,
     name: seoByLocale[locale].siteName, url: home,
     logo: SITE_LOGO, image: PRACTITIONER_IMAGE,
-    description: seoByLocale[locale].routes['/'].description,
+    description: serviceLocale?.description ?? seoByLocale[locale].routes['/'].description,
     email: SITE_EMAIL, telephone: SITE_PHONE,
-    areaServed: [{ '@type': 'Country', name: 'Brazil' }, { '@type': 'Country', name: 'Sweden' }, { '@type': 'Continent', name: 'Europe' }],
+    areaServed: [{ '@type': 'Country', name: brazil }, { '@type': 'Country', name: sweden }, { '@type': 'Continent', name: europe }],
     founder: { '@id': PRACTITIONER_ID }, sameAs: [SITE_INSTAGRAM],
     contactPoint: {
       '@type': 'ContactPoint', contactType: 'Appointment enquiries',
@@ -347,7 +358,9 @@ function buildStructuredData(locale, path, page) {
   };
   const services = hub.items.map((item) => ({
     '@type': 'Service', '@id': `${absoluteUrl(locale, item.routePath)}#service`,
-    name: item.label, description: item.description, url: absoluteUrl(locale, item.routePath),
+    name: item.label, description: item.description,
+    ...(serviceLocale ? { audience: { '@type': 'Audience', audienceType: serviceLocale.audience } } : {}),
+    url: absoluteUrl(locale, item.routePath),
     provider: { '@id': ORGANIZATION_ID }, areaServed: business.areaServed,
     availableChannel: { '@type': 'ServiceChannel', serviceUrl: absoluteUrl(locale, item.routePath), availableLanguage: languages },
   }));

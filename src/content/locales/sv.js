@@ -23,7 +23,7 @@ export const sv = {
     hero: {
       mainTitle: "Psykoterapi online för vuxna",
       tagline:
-        "För brasilianare i Brasilien och Europa. Ett utrymme för samtal om trauma, ångest, stress, relationer och återkommande mönster, på portugisiska, engelska eller svenska.",
+        "Psykoterapi online för vuxna, bland annat brasilianare och andra som bor utanför sitt hemland. Här kan du prata om trauma, ångest, stress, relationer och återkommande mönster på portugisiska, engelska eller svenska.",
       ctaLabel: 'Börja här',
       sideLabels: {
         left: 'Onlinebehandling',
@@ -107,7 +107,7 @@ export const sv = {
       paragraphs: [
   "Jag heter Ricardo Correa och är klinisk psykolog, CRP 05/40839. Jag utbildade mig i Brasilien 2008 och har 18 års klinisk erfarenhet. Jag har också svensk psykologlegitimation sedan 2013.",
   "Mina utbildningar omfattar EMDR, nivå 1 i Sverige 2015 och nivå 2 i Spanien 2017, ACT och FACT mellan 2017 och 2019, schematerapi mellan 2021 och 2023, med utbildning erkänd av ISST, samt KBT vid Beck Institute.",
-  "Jag arbetar enbart online med EMDR, schematerapi, KBT och ACT. Kontakten riktar sig till brasilianare i Brasilien och Europa och kan handla om trauma, ångest, stress, relationer, återkommande mönster och livshistoria. Insatserna väljs utifrån individuell bedömning och målsättning."
+  "Jag arbetar enbart online med EMDR, schematerapi, KBT och ACT. Jag arbetar med vuxna, även med dig som bor utomlands. Vi kan prata om trauma, ångest, stress, relationer, återkommande mönster och din livshistoria. Insatserna väljs utifrån individuell bedömning och målsättning."
 ],
       meaningTitle: 'Betydelsen: Vidare',
       meaningText:
@@ -138,7 +138,7 @@ export const sv = {
       brandName: 'Vidare Psicologia Integral',
       availability: 'Endast online',
       brandDescription:
-        "Psykoterapi online för brasilianare i Brasilien och Europa. Samtal på portugisiska, engelska och svenska, med hänsyn till personens livshistoria och sammanhang.",
+        "Psykoterapi online för vuxna, även för dig som bor utomlands. Samtal på portugisiska, engelska och svenska, med hänsyn till din livshistoria och situation.",
       quickLinksTitle: 'Snabblänkar',
       quickLinksAria: 'Snabblänkar',
       contactsTitle: 'Kontakter',
@@ -266,32 +266,28 @@ export const sv = {
       subtitle: "Information som hjälper dig att förstå hur psykoterapin och kontakten fungerar.",
       items: [
   {
-    "question": "Vad händer under det första samtalet?",
-    "answer": "Det första samtalet handlar om vad som får dig att söka terapi och vad du önskar av kontakten. Vi går igenom din bakgrund, hur samtalen fungerar och om onlinebehandling passar dina behov just nu."
+    "question": "Hur går det första samtalet till?",
+    "answer": "Första gången pratar vi om vad som fått dig att söka hjälp, vad du hoppas på och om onlineterapi passar dig. Samtalen är 50 minuter, eller 90 minuter vid EMDR. Hur länge vi arbetar tillsammans och vad du får ut av terapin varierar, och vi följer upp dina mål under tiden."
   },
   {
     "question": "Vilka behandlingsmetoder använder du?",
-    "answer": "Jag arbetar med EMDR, schematerapi, kognitiv beteendeterapi (KBT) och Acceptance and Commitment Therapy (ACT). Valet utgår från bedömningen, dina mål och hur du upplever svårigheterna, och olika arbetssätt kan ingå under behandlingen."
+    "answer": "Jag arbetar med EMDR, schematerapi, KBT och ACT. EMDR har vetenskapligt stöd vid trauma och PTSD och kan övervägas vid andra svårigheter efter bedömning. Vi kan arbeta med EMDR online om det passar dig och din situation."
   },
   {
-    "question": "Kan EMDR genomföras online?",
-    "answer": "EMDR kan genomföras online när bedömningen visar att formatet är lämpligt. Metoden har vetenskapligt stöd vid trauma och posttraumatiskt stressyndrom (PTSD), och kan övervägas vid andra svårigheter efter en individuell bedömning."
-  },
-  {
-    "question": "Kan jag gå i terapi om jag bor utanför Brasilien?",
-    "answer": "Kontakten sker online och riktar sig till brasilianare i Brasilien och Europa. I ett första samtal går vi igenom var du befinner dig, möjliga tider och förutsättningarna för behandlingen, inklusive vilket stöd som finns där du bor."
-  },
-  {
-    "question": "Hur långa är samtalen och behandlingen?",
-    "answer": "Samtalen är 50 minuter, eller 90 minuter vid EMDR. Behandlingens längd varierar utifrån dina svårigheter, din livshistoria och dina mål, som vi följer upp under kontakten, utan löften om en viss tid eller ett visst resultat."
+    "question": "Kan jag gå i terapi online om jag bor utomlands?",
+    "answer": "Ja, jag arbetar online med vuxna, även med dig som bor utomlands. Samtalen kan hållas på portugisiska, engelska eller svenska. När vi pratar första gången går vi igenom var du bor, vilka tider som passar och vilket stöd som finns nära dig."
   },
   {
     "question": "Hur hanteras integritet och sekretess?",
     "answer": "Jag respekterar den professionella tystnadsplikten enligt yrkesetiska regler, inklusive dess gränser och skyldigheter. Samtalen sker online i en krypterad plattform som uppfyller kraven enligt HIPAA, GDPR och LGPD. Vi pratar också om hur du kan värna din integritet där du deltar."
   },
   {
-    "question": "Tar du emot via sjukförsäkring och vilka språk erbjuds?",
-    "answer": "Kontakten sker privat, utan sjukförsäkringsplaner, på portugisiska, engelska eller svenska. Du kan ta en första kontakt via WhatsApp, e-post eller formuläret på webbplatsen."
+    "question": "Kan jag använda min sjukvårdsförsäkring?",
+    "answer": "Nej. Samtalen är privata och du betalar själv, utan sjukvårdsförsäkring. När du hör av dig första gången kan du fråga vad ett samtal kostar och hur det går till."
+  },
+  {
+    "question": "Vilka språk kan jag välja för samtalen?",
+    "answer": "Du kan välja portugisiska, engelska eller svenska. Berätta gärna vilket språk du helst vill prata när du hör av dig."
   }
 ],
     },

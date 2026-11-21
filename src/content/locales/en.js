@@ -23,7 +23,7 @@ export const en = {
     hero: {
       mainTitle: "Online psychotherapy for adults",
       tagline:
-        "For Brazilians in Brazil and Europe. A space to discuss trauma, anxiety, stress, relationships and recurring patterns, in Portuguese, English or Swedish.",
+        "Online therapy for adults, including Brazilians and others living outside their home country. A space to talk about trauma, anxiety, stress, relationships and recurring patterns in Portuguese, English or Swedish.",
       ctaLabel: 'Talk to us',
       sideLabels: {
         left: 'Online care',
@@ -107,7 +107,7 @@ export const en = {
       paragraphs: [
   "I am Ricardo Correa, a clinical psychologist, CRP 05/40839. I qualified in Brazil in 2008 and have 18 years of clinical experience. I have also been licensed as a psychologist in Sweden since 2013.",
   "My training includes EMDR, level 1 in Sweden in 2015 and level 2 in Spain in 2017, ACT and FACT from 2017 to 2019, Schema Therapy from 2021 to 2023, with training recognised by ISST, and CBT at the Beck Institute.",
-  "I work exclusively online, using EMDR, Schema Therapy, CBT and ACT. Care is intended for Brazilians in Brazil and Europe and considers trauma, anxiety, stress, relationships, recurring patterns and life history. Interventions are chosen according to individual assessment and goals."
+  "I work exclusively online, using EMDR, Schema Therapy, CBT and ACT. I work with adults, including people living abroad, and we can talk about trauma, anxiety, stress, relationships, recurring patterns and your life history. Interventions are chosen according to individual assessment and goals."
 ],
       meaningTitle: 'The Meaning: Vidare',
       meaningText:
@@ -138,7 +138,7 @@ export const en = {
       brandName: 'Vidare Psicologia Integral',
       availability: 'Online sessions only',
       brandDescription:
-        "Online psychotherapy for Brazilians in Brazil and Europe. Care in Portuguese, English and Swedish, with attention to each person’s life history and circumstances.",
+        "Online psychotherapy for adults, including people living abroad. Sessions in Portuguese, English and Swedish, with attention to each person’s life history and circumstances.",
       quickLinksTitle: 'Quick links',
       quickLinksAria: 'Quick links',
       contactsTitle: 'Contact',
@@ -278,8 +278,8 @@ export const en = {
     "answer": "EMDR can be delivered online when assessment indicates that this format is appropriate. It has scientific support for trauma and post-traumatic stress disorder (PTSD), and may be considered for other concerns after individual assessment."
   },
   {
-    "question": "Can I have therapy while living outside Brazil?",
-    "answer": "Online care is intended for Brazilians living in Brazil and Europe. In our initial conversation, we check your location, scheduling and the conditions for ongoing care, including support available where you live."
+    "question": "Can I have therapy online if I live abroad?",
+    "answer": "Yes, I work online with adults, including people living abroad, in Portuguese, English and Swedish. When we first talk, we can discuss where you live, what times work and what support is available to you nearby."
   },
   {
     "question": "How long are sessions and how long does therapy take?",
